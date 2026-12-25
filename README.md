@@ -1,16 +1,14 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=170&section=header&text=Pratham%20Tailor&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20%2F%20ML%20%26%20Data%20Systems%20Engineer&descSize=18&descAlignY=62&descColor=9ecbff" width="100%" />
+<h1>Pratham Tailor</h1>
+<h3>AI / ML &amp; Data Systems Engineer</h3>
 
-<!-- Typing Tagline -->
-<a href="https://oxygen-o2d.github.io/MyPortfolioWebsite/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=AI+Pipelines+%26+Data+Transformation;Local-First+RAG+%26+Autonomous+Agents;Neural+Media+Forensics+%26+Computer+Vision;B.E.+CS+%7C+9.48+CGPA+%7C+GDG+AI%2FML+Co-Head" alt="Typing SVG" />
-</a>
+<p align="center">
+  <a href="https://oxygen-o2d.github.io/MyPortfolioWebsite/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=AI+Pipelines+%26+Data+Transformation;Local-First+RAG+%26+Autonomous+Agents;Neural+Media+Forensics+%26+Computer+Vision;B.E.+CS+%7C+9.48+CGPA+%7C+GDG+AI%2FML+Co-Head" alt="Typing SVG" />
+  </a>
+</p>
 
-<br />
-
-<!-- Social Links -->
 <p align="center">
   <a href="https://oxygen-o2d.github.io/MyPortfolioWebsite/">
     <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=58A6FF" alt="Portfolio" />
@@ -100,7 +98,3 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Oxygen-O2d&theme=github-dark-blue&hide_border=true&background=0d1117" />
 </div>
-
-<br />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:161b22,100:0d1117&height=90&section=footer" width="100%" />
