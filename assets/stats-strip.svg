@@ -1,0 +1,39 @@
+<svg width="960" height="136" viewBox="0 0 960 136" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="bp-grid-s" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1446D6" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Blueprint drafting grid background -->
+  <rect width="960" height="136" fill="#EBF0F4"/>
+  <rect width="960" height="136" fill="url(#bp-grid-s)"/>
+
+  <!-- Card 1: Current Role -->
+  <rect x="28" y="22" width="214" height="96" fill="#0D1117"/>
+  <rect x="24" y="18" width="214" height="96" fill="#FFFFFF" stroke="#0D1117" stroke-width="2"/>
+  <text x="42" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#1446D6" letter-spacing="0.8">CURRENT ROLE</text>
+  <text x="42" y="74" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-size="25" font-weight="800" fill="#0D1117">Forestallers</text>
+  <text x="42" y="96" font-family="'Inter', system-ui, sans-serif" font-size="12.5" font-weight="500" fill="#0D1117" fill-opacity="0.78">AI &amp; Data Intern</text>
+
+  <!-- Card 2: Academics -->
+  <rect x="260" y="22" width="214" height="96" fill="#0D1117"/>
+  <rect x="256" y="18" width="214" height="96" fill="#FFFFFF" stroke="#0D1117" stroke-width="2"/>
+  <text x="274" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#1446D6" letter-spacing="0.8">ACADEMICS</text>
+  <text x="274" y="76" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-size="30" font-weight="800" fill="#0D1117">9.48</text>
+  <text x="274" y="96" font-family="'Inter', system-ui, sans-serif" font-size="12.5" font-weight="500" fill="#0D1117" fill-opacity="0.78">CGPA &#183; Institute Rank 3</text>
+
+  <!-- Card 3: Leadership -->
+  <rect x="492" y="22" width="214" height="96" fill="#0D1117"/>
+  <rect x="488" y="18" width="214" height="96" fill="#FFFFFF" stroke="#0D1117" stroke-width="2"/>
+  <text x="506" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#1446D6" letter-spacing="0.8">LEADERSHIP</text>
+  <text x="506" y="74" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-size="25" font-weight="800" fill="#0D1117">GDG Lead</text>
+  <text x="506" y="96" font-family="'Inter', system-ui, sans-serif" font-size="12.5" font-weight="500" fill="#0D1117" fill-opacity="0.78">Tech &amp; AI/ML Co-Head</text>
+
+  <!-- Card 4: Amazon ML Hackathon -->
+  <rect x="724" y="22" width="214" height="96" fill="#0D1117"/>
+  <rect x="720" y="18" width="214" height="96" fill="#FFFFFF" stroke="#0D1117" stroke-width="2"/>
+  <text x="738" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#1446D6" letter-spacing="0.8">AMAZON ML HACKATHON</text>
+  <text x="738" y="76" font-family="'Space Grotesk', 'Inter', system-ui, sans-serif" font-size="30" font-weight="800" fill="#0D1117">#599</text>
+  <text x="738" y="96" font-family="'Inter', system-ui, sans-serif" font-size="12.5" font-weight="500" fill="#0D1117" fill-opacity="0.78">of ~2,000 teams</text>
+</svg>
