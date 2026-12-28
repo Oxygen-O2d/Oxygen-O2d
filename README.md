@@ -87,8 +87,8 @@
 ### `04 / GITHUB TELEMETRY`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Oxygen-O2d&show_icons=true&bg_color=EBF0F4&title_color=1446D6&text_color=0D1117&icon_color=1446D6&border_color=0D1117&border_radius=0" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oxygen-O2d&layout=compact&langs_count=6&bg_color=EBF0F4&title_color=1446D6&text_color=0D1117&border_color=0D1117&border_radius=0" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Oxygen-O2d&show_icons=true&bg_color=EBF0F4&title_color=1446D6&text_color=0D1117&icon_color=1446D6&border_color=0D1117&border_radius=0" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Oxygen-O2d&layout=compact&langs_count=6&bg_color=EBF0F4&title_color=1446D6&text_color=0D1117&border_color=0D1117&border_radius=0" alt="Top Languages" />
 </div>
 
 <br />
